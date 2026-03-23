@@ -32,10 +32,12 @@ def main():
         
 
         screen.fill("black")
+        player.update(dt)
         player.draw(screen)
         pygame.display.flip()
         dt = new_clock.tick(60)/1000
         #print(dt)
+        
 
         for event in pygame.event.get():
             if event.type == pygame.QUIT:
